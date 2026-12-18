@@ -1,0 +1,114 @@
+@media (max-width: 850px) {
+  .topbar nav {
+    gap: 12px;
+  }
+  .hero {
+    padding-top: 70px;
+  }
+  .workflow ol {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .feature-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 620px) {
+  :root {
+    --header-height: 66px;
+  }
+  .container,
+  .app-container {
+    width: calc(100% - 32px);
+  }
+  .topbar {
+    padding-inline: 16px;
+  }
+  .topbar nav {
+    display: none;
+  }
+  .brand {
+    font-size: 13px;
+  }
+  .header-actions .button {
+    padding-inline: 12px;
+    font-size: 11px;
+  }
+  .hero {
+    padding-top: 54px;
+    padding-bottom: 40px;
+  }
+  .hero h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+  }
+  .hero-copy {
+    font-size: 14px;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .panel-grid,
+  .feature-grid,
+  .stats-grid,
+  .notice-grid {
+    grid-template-columns: 1fr;
+  }
+  .metric {
+    border-left: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .metric:last-child {
+    border-bottom: 0;
+  }
+  .section {
+    padding-block: 38px;
+  }
+  .section h2,
+  .workflow h2 {
+    font-size: 24px;
+  }
+  .workflow ol {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer {
+    gap: 12px;
+    flex-direction: column;
+  }
+  .app-container {
+    margin-top: 32px;
+  }
+  .page-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .page-title h1 {
+    font-size: 25px;
+  }
+  .analysis-row {
+    grid-template-columns: 1fr 0.6fr;
+    gap: 8px;
+  }
+  .analysis-row time {
+    grid-column: 1/-1;
+  }
+  .analyze-form {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  .analyze-form label,
+  .analyze-form .upload-field,
+  .analyze-form .alert,
+  .analyze-form button {
+    grid-column: 1;
+  }
+  .auth-card {
+    padding: 24px;
+  }
+  .notice-card {
+    flex-direction: column;
+  }
+  .workflow li {
+    align-items: flex-start;
+  }
+}
